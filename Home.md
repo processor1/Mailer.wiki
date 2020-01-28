@@ -1,5 +1,7 @@
+
+***
 # Java Desktop Application (Mailer )
-## Very simple java desktop application developed in netbeans ide ,which allow you to send mail .
+## Very simple java desktop application developed in NetBeans ide, which allows you to send mail.
 
 # Screenshot of the running application 
 ![](https://github.com/processor1/Mailer/blob/master/33ab14dc-2756-499f-93c2-25a82e6d658b.jpg)
