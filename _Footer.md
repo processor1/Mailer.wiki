@@ -1,0 +1,1 @@
+Self-thought Java developer hava a strong passion for software development and patterns (algorithms/DS)
